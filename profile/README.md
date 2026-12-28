@@ -29,6 +29,6 @@ A bitcoin miner for your home that you can open. Its board files and its firmwar
 
 The design began as the [Bitaxe Gamma 601](https://github.com/bitaxeorg/bitaxeGamma), and the firmware as ESP-Miner. Both are the work of [bitaxeorg](https://github.com/bitaxeorg). Thank you.
 
-[SatSmith](https://github.com/satsmith) keeps these repositories and the open files. Questions about your miner: support@ustarminer.com.
+[SatSmith](https://github.com/satsmith) keeps these repositories and the open files. A question about the firmware or the board files? [Open an issue](https://github.com/ustarminer/StarMiner/issues/new/choose). About an order: support@ustarminer.com.
 
 <sub>Bitaxe is the name of its owners. It stands here, and in the print of the board, only to say where the design comes from.</sub>
