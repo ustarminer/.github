@@ -14,7 +14,7 @@ A bitcoin miner for your home that you can open. Its board files and its firmwar
 
 | Repository | What it holds | Licence |
 |:--|:--|:--|
-| [**StarMiner**](https://github.com/ustarminer/StarMiner) | The firmware of the 601 and the 601a, a modified [ESP-Miner](https://github.com/bitaxeorg/ESP-Miner): source, build guide, tests | GPL-3.0 |
+| [**StarMiner**](https://github.com/ustarminer/StarMiner) | The firmware of the 601 and the 601a, a modified [ESP-Miner](https://github.com/bitaxeorg/ESP-Miner): source, build guide, tests, and [binaries built from this source](https://github.com/ustarminer/StarMiner/releases) | GPL-3.0 |
 | [**StarMiner-hardware**](https://github.com/ustarminer/StarMiner-hardware) | Three boards: schematics, KiCad and Gerber files, parts lists | CERN-OHL-S-2.0 |
 | [**ustarminer.github.io**](https://github.com/ustarminer/ustarminer.github.io) | The website, and [the film](https://github.com/ustarminer/ustarminer.github.io/releases/tag/film-601a) to download | |
 
